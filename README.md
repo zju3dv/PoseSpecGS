@@ -14,7 +14,7 @@ State Key Laboratory of CAD&CG, Zhejiang University
 [![Video](https://img.shields.io/badge/Video-Overview-ef4444?style=flat-square&logo=youtube&logoColor=white)](https://zju3dv.github.io/PoseSpecGS/#video)
 [![arXiv](https://img.shields.io/badge/arXiv-2612.22300-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.22300)
 ![Hugging Face Papers coming soon](https://img.shields.io/badge/HF-Coming_Soon-lightgrey?style=flat-square&logo=huggingface "Hugging Face Papers")
-![Code coming soon](https://img.shields.io/badge/Code-Coming_Soon-lightgrey?style=flat-square)
+[![Code coming soon](https://img.shields.io/badge/Code-Coming_Soon-lightgrey?style=flat-square)](https://github.com/zju3dv/PoseSpecGS#code)
 
 [Overview](#overview) · [Method](#method) · [Results](#results) · [Code](#code) · [Citation](#citation)
 
