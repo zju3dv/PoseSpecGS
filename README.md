@@ -3,17 +3,18 @@
 <h2>PoseSpecGS</h2>
 <h3>Pose-Aligned Multimodal Gaussian Splatting<br>with Spectrum-Response Rendering</h3>
 
-[Tao Cheng](https://academic.tao-cheng.cc/)<sup>*</sup>, [Xingxuan Li](https://github.com/Leo11-strive)<sup>*</sup>, [Yuanhang Lei](https://github.com/huahuo359)<sup>‡</sup>, Weiran Shi,<br>
+[Tao Cheng](https://academic.tao-cheng.cc/)<sup>&#42;</sup>, [Xingxuan Li](https://github.com/Leo11-strive)<sup>&#42;</sup>, [Yuanhang Lei](https://github.com/huahuo359)<sup>‡</sup>, Weiran Shi,<br>
 Minghao Feng, [Zesong Yang](https://github.com/YZsZY), [Hujun Bao](http://www.cad.zju.edu.cn/home/bao/), [Zhaopeng Cui](https://zhpcui.github.io/)<sup>†</sup>
 
 State Key Laboratory of CAD&CG, Zhejiang University
 
-<sup>*</sup> Equal contribution &nbsp; · &nbsp; <sup>‡</sup> Project lead &nbsp; · &nbsp; <sup>†</sup> Corresponding author
+<sup>&#42;</sup> Equal contribution &nbsp; · &nbsp; <sup>‡</sup> Project lead &nbsp; · &nbsp; <sup>†</sup> Corresponding author
 
 [![Project Page](https://img.shields.io/badge/Project_Page-PoseSpecGS-2563eb?style=flat-square)](https://zju3dv.github.io/PoseSpecGS/)
 [![Video](https://img.shields.io/badge/Video-Overview-ef4444?style=flat-square&logo=youtube&logoColor=white)](https://zju3dv.github.io/PoseSpecGS/#video)
-![Paper](https://img.shields.io/badge/Paper-Coming_Soon-lightgrey?style=flat-square)
-![Code](https://img.shields.io/badge/Code-Coming_Soon-lightgrey?style=flat-square)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.22300-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.22300)
+![Hugging Face Papers coming soon](https://img.shields.io/badge/HF-Coming_Soon-lightgrey?style=flat-square&logo=huggingface "Hugging Face Papers")
+![Code coming soon](https://img.shields.io/badge/Code-Coming_Soon-lightgrey?style=flat-square)
 
 [Overview](#overview) · [Method](#method) · [Results](#results) · [Code](#code) · [Citation](#citation)
 
@@ -61,4 +62,14 @@ Code and setup instructions are coming soon. Please check back for updates.
 
 ## 📝 Citation
 
-The paper and citation information are coming soon.
+```bibtex
+@misc{cheng2026posespecgsposealignedmultimodalgaussian,
+  title={{PoseSpecGS}: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering},
+  author={Tao Cheng and Xingxuan Li and Yuanhang Lei and Weiran Shi and Minghao Feng and Zesong Yang and Hujun Bao and Zhaopeng Cui},
+  year={2026},
+  eprint={2612.22300},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2612.22300},
+}
+```
